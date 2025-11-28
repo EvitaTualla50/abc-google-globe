@@ -1,0 +1,6 @@
+{
+  "product_name": "Snowflake",
+  "base_price_mrc": 120000,
+  "base_price_otc": 30000,
+  "description": "Cloud data warehouse storage compute."
+}

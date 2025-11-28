@@ -1,0 +1,10 @@
+flask
+gunicorn
+requests
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+google-cloud-core
+google-cloud-bigquery
+google-generativeai>=0.5.0
+

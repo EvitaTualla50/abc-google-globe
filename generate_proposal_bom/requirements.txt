@@ -1,0 +1,6 @@
+flask
+google-cloud-storage
+google-cloud-bigquery
+gunicorn
+reportlab
+

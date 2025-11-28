@@ -1,0 +1,25 @@
+agent_name: "BSC Workflow Intelligence Agent"
+description: "Central orchestrator for Globe B2B Consulting workflow automation"
+version: "1.0"
+
+tools:
+  - name: add_tracker_entry
+    endpoint_env: ADD_TRACKER_ENTRY_URL
+
+  - name: add_scoping_entry
+    endpoint_env: ADD_SCOPING_ENTRY_URL
+
+  - name: recommend_product
+    endpoint_env: RECOMMEND_PRODUCT_URL
+
+  - name: generate_proposal_bom
+    endpoint_env: GENERATE_PROPOSAL_BOM_URL
+
+  - name: update_entry
+    endpoint_env: UPDATE_ENTRY_URL
+
+  - name: get_client_context
+    endpoint_env: GET_CLIENT_CONTEXT_URL
+
+  - name: get_dashboard_data
+    endpoint_env: GET_DASHBOARD_DATA_URL
